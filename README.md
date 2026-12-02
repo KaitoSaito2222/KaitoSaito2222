@@ -63,4 +63,3 @@
 
 - 🌐 **Portfolio:** [kaitosaito.vercel.app](https://kaitosaito.vercel.app)
 - 📧 **Email:** [kat31kat10@gmail.com](mailto:kat31kat10@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/kaito-saito](https://linkedin.com/in/kaito-saito)
